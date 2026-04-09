@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Ravi Kumar",
+    "email": "ravi@gmail.com",
+    "phone": "9876543210"
+  },
+  {
+    "id": 2,
+    "name": "Priya Sharma",
+    "email": "priya@gmail.com",
+    "phone": "9876500000"
+  },
+  {
+    "id": 3,
+    "name": "Arjun Reddy",
+    "email": "arjun@gmail.com",
+    "phone": "9123456780"
+  }
+]
